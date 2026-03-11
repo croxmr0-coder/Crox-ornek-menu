@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CroxST - QR Menü</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header / Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="logo-container">
+                <div class="logo-image-wrapper">
+                    <img id="logoPreview" src="images/logo.png" alt="CroxST Logo" onerror="this.style.display='none'">
+                    <div class="logo-text" id="logoText">CroxST</div>
+                </div>
+                <div class="tagline">Lezzetin Yeni Adresi</div>
+            </div>
+            <p class="hero-description">
+                Taze malzemeler, özel tarifler ve unutulmaz tatlar. 
+                CroxST'te her yemek bir deneyim!
+            </p>
+            <div class="hero-info">
+                <span><i class="fas fa-clock"></i> 09:00 - 23:00</span>
+                <a href="https://www.google.com/maps/search/?api=1&query=Nevşehir+Merkez+Nissara+AVM" target="_blank" class="location-link">
+                    <i class="fas fa-map-marker-alt"></i> Nevşehir Merkez
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <!-- Category Navigation -->
+    <nav class="category-nav" id="categoryNav">
+        <div class="nav-container">
+            <button class="nav-item active" data-category="all">
+                <i class="fas fa-th-large"></i> Tümü
+            </button>
+            <button class="nav-item" data-category="kahvalti">
+                <i class="fas fa-coffee"></i> Kahvaltı
+            </button>
+            <button class="nav-item" data-category="baslangic">
+                <i class="fas fa-utensils"></i> Başlangıç
+            </button>
+            <button class="nav-item" data-category="ana-yemek">
+                <i class="fas fa-drumstick-bite"></i> Ana Yemek
+            </button>
+            <button class="nav-item" data-category="burger">
+                <i class="fas fa-hamburger"></i> Burger
+            </button>
+            <button class="nav-item" data-category="pizza">
+                <i class="fas fa-pizza-slice"></i> Pizza
+            </button>
+            <button class="nav-item" data-category="tatli">
+                <i class="fas fa-ice-cream"></i> Tatlı
+            </button>
+            <button class="nav-item" data-category="icecek">
+                <i class="fas fa-glass-martini-alt"></i> İçecek
+            </button>
+        </div>
+    </nav>
+
+    <!-- Menu Section -->
+    <main class="menu-section">
+        <div class="container">
+            <h2 class="section-title">Menümüz</h2>
+            
+            <!-- Kahvaltı -->
+            <div class="menu-category" id="kahvalti">
+                <h3 class="category-title">
+                    <span class="category-icon"><i class="fas fa-coffee"></i></span>
+                    Kahvaltı
+                </h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/kahvalti-serpme.jpg" alt="Serpme Kahvaltı">
+                            <span class="badge">Popüler</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Serpme Kahvaltı</h4>
+                                <span class="price">₺185</span>
+                            </div>
+                            <p class="description">Beyaz peynir, kaşar, zeytin, bal-kaymak, domates, salatalık, yumurta, reçel çeşitleri</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/kahvalti-menemen.jpg" alt="Menemen">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Menemen</h4>
+                                <span class="price">₺75</span>
+                            </div>
+                            <p class="description">Domates, biber, yumurta ve özel baharatlar ile</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/kahvalti-sucuklu-yumurta.jpg" alt="Sucuklu Yumurta">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Sucuklu Yumurta</h4>
+                                <span class="price">₺95</span>
+                            </div>
+                            <p class="description">Ev yapımı sucuk, yumurta ve tereyağı</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Başlangıç -->
+            <div class="menu-category" id="baslangic">
+                <h3 class="category-title">
+                    <span class="category-icon"><i class="fas fa-utensils"></i></span>
+                    Başlangıçlar
+                </h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/baslangic-patates.jpg" alt="Patates Kızartması">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Patates Kızartması</h4>
+                                <span class="price">₺55</span>
+                            </div>
+                            <p class="description">Çıtır çıtır patates kızartması, özel sos ile</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/baslangic-sogan-halkasi.jpg" alt="Soğan Halkası">
+                            <span class="badge">Yeni</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Soğan Halkası</h4>
+                                <span class="price">₺65</span>
+                            </div>
+                            <p class="description">Pane kaplamalı çıtır soğan halkaları</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/baslangic-mozzarella.jpg" alt="Mozzarella Sticks">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Mozzarella Sticks</h4>
+                                <span class="price">₺85</span>
+                            </div>
+                            <p class="description">Kızarmış mozzarella peyniri, marinara sos ile</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/baslangic-nachos.jpg" alt="Nachos">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Nachos</h4>
+                                <span class="price">₺95</span>
+                            </div>
+                            <p class="description">Mısır cipsi, cheddar peyniri, jalapeno, salsa ve guacamole</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ana Yemek -->
+            <div class="menu-category" id="ana-yemek">
+                <h3 class="category-title">
+                    <span class="category-icon"><i class="fas fa-drumstick-bite"></i></span>
+                    Ana Yemekler
+                </h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/anayemek-kofte.jpg" alt="Izgara Köfte">
+                            <span class="badge">Çok Satan</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Izgara Köfte</h4>
+                                <span class="price">₺165</span>
+                            </div>
+                            <p class="description">Özel baharatlı dana köfte, ızgara sebzeler ve pilav ile</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/anayemek-tavuk-sis.jpg" alt="Tavuk Şiş">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Tavuk Şiş</h4>
+                                <span class="price">₺145</span>
+                            </div>
+                            <p class="description">Marine edilmiş tavuk göğsü, ızgara biber ve soğan ile</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/anayemek-bonfile.jpg" alt="Bonfile Steak">
+                            <span class="badge">Özel</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Bonfile Steak</h4>
+                                <span class="price">₺285</span>
+                            </div>
+                            <p class="description">Dana bonfile, mantar sos, ızgara sebzeler ve patates püresi</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/anayemek-alfredo.jpg" alt="Fettuccine Alfredo">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Fettuccine Alfredo</h4>
+                                <span class="price">₺135</span>
+                            </div>
+                            <p class="description">Krema soslu taze makarna, tavuk ve parmesan peyniri</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Burger -->
+            <div class="menu-category" id="burger">
+                <h3 class="category-title">
+                    <span class="category-icon"><i class="fas fa-hamburger"></i></span>
+                    Burgerler
+                </h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/burger-klasik.jpg" alt="Klasik Burger">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Klasik Burger</h4>
+                                <span class="price">₺125</span>
+                            </div>
+                            <p class="description">150gr dana köfte, cheddar, marul, domates, özel sos</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/burger-ozel.jpg" alt="CroxST Burger">
+                            <span class="badge">Özel</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>CroxST Özel Burger</h4>
+                                <span class="price">₺165</span>
+                            </div>
+                            <p class="description">200gr dana köfte, 2 kat cheddar, karamelize soğan, mantar, özel sos</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/burger-tavuk.jpg" alt="Tavuk Burger">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Çıtır Tavuk Burger</h4>
+                                <span class="price">₺115</span>
+                            </div>
+                            <p class="description">Pane tavuk göğsü, coleslaw, turşu, özel sos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pizza -->
+            <div class="menu-category" id="pizza">
+                <h3 class="category-title">
+                    <span class="category-icon"><i class="fas fa-pizza-slice"></i></span>
+                    Pizzalar
+                </h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/pizza-margherita.jpg" alt="Margherita">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Margherita</h4>
+                                <span class="price">₺105</span>
+                            </div>
+                            <p class="description">Domates sos, mozzarella, fesleğen</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/pizza-pepperoni.jpg" alt="Pepperoni">
+                            <span class="badge">Popüler</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Pepperoni</h4>
+                                <span class="price">₺135</span>
+                            </div>
+                            <p class="description">Domates sos, mozzarella, pepperoni, zeytin</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/pizza-karisik.jpg" alt="Karışık Pizza">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Karışık Pizza</h4>
+                                <span class="price">₺155</span>
+                            </div>
+                            <p class="description">Sucuk, salam, mantar, zeytin, biber, mısır, mozzarella</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tatlı -->
+            <div class="menu-category" id="tatli">
+                <h3 class="category-title">
+                    <span class="category-icon"><i class="fas fa-ice-cream"></i></span>
+                    Tatlılar
+                </h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/tatli-sufle.jpg" alt="Sufle">
+                            <span class="badge">Çok Satan</span>
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Çikolatalı Sufle</h4>
+                                <span class="price">₺85</span>
+                            </div>
+                            <p class="description">Sıcak çikolatalı sufle, vanilya dondurma ile</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/tatli-cheesecake.jpg" alt="Cheesecake">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Frambuazlı Cheesecake</h4>
+                                <span class="price">₺95</span>
+                            </div>
+                            <p class="description">New York usulü cheesecake, frambuaz sosu ile</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/tatli-waffle.jpg" alt="Waffle">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Waffle</h4>
+                                <span class="price">₺105</span>
+                            </div>
+                            <p class="description">Belçika waffle, çikolata, muz, çilek, dondurma</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- İçecek -->
+            <div class="menu-category" id="icecek">
+                <h3 class="category-title">
+                    <span class="category-icon"><i class="fas fa-glass-martini-alt"></i></span>
+                    İçecekler
+                </h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/icecek-turk-kahvesi.jpg" alt="Türk Kahvesi">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Türk Kahvesi</h4>
+                                <span class="price">₺35</span>
+                            </div>
+                            <p class="description">Geleneksel Türk kahvesi, lokum ile</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/icecek-latte.jpg" alt="Latte">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Latte</h4>
+                                <span class="price">₺55</span>
+                            </div>
+                            <p class="description">Espresso, buharlanmış süt, süt köpüğü</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/icecek-limonata.jpg" alt="Limonata">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Ev Yapımı Limonata</h4>
+                                <span class="price">₺45</span>
+                            </div>
+                            <p class="description">Taze sıkılmış limon, nane, buz</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/icecek-milkshake.jpg" alt="Milkshake">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Milkshake</h4>
+                                <span class="price">₺65</span>
+                            </div>
+                            <p class="description">Çilek, çikolata veya vanilya seçenekleri</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/icecek-kola.jpg" alt="Kola">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Kola / Fanta / Sprite</h4>
+                                <span class="price">₺35</span>
+                            </div>
+                            <p class="description">330ml kutu içecekler</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/icecek-su.jpg" alt="Su">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h4>Su</h4>
+                                <span class="price">₺15</span>
+                            </div>
+                            <p class="description">500ml şişe su</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">CroxST</div>
+            <div class="footer-info">
+                <p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Nevşehir+Merkez+Nissara+AVM" target="_blank" class="footer-location-link">
+                        <i class="fas fa-map-marker-alt"></i> Nevşehir Merkez, Nissara AVM
+                    </a>
+                </p>
+                <p><i class="fas fa-phone"></i> +90 542 134 83 50</p>
+                <p><i class="fas fa-envelope"></i> info@croxst.com</p>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p class="copyright">© 2026 CroxST. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <!-- Fixed WhatsApp Button -->
+    <a href="https://wa.me/905421348350" class="whatsapp-float" target="_blank" title="WhatsApp'tan Bize Ulaşın">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Bize Yazın!</span>
+    </a>
+
+    <script src="main.js"></script>
+</body>
+</html>
